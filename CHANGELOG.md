@@ -4,6 +4,8 @@ All notable changes to this project will be documented in this file, per [the Ke
 
 ## [Unreleased]
 
+## [1.3.3] - 2026-12-07
+
 ### Changed
 
 - The settings menu entry is now **Settings → AI Prompts**. The page title stays "Outstand AI".
