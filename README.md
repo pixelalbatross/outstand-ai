@@ -27,11 +27,11 @@ Each prompt can be set per post or as a site-wide default.
 3. Enter a prompt for the post (for example, the Featured Image or Excerpt direction). This overrides the site-wide default for that post.
 4. Generate the featured image or excerpt with the AI plugin as usual — Outstand AI injects your prompt.
 
-Site-wide defaults are managed under **Settings → Outstand AI**. When the WordPress/Gutenberg **Guidelines** feature is available, manage the global direction there instead (the **Images** guideline for featured images, the **Copy** guideline for excerpts); Outstand AI defers to it and keeps the per-post override.
+Site-wide defaults are managed under **Settings → AI Prompts**. When the WordPress/Gutenberg **Guidelines** feature is available, manage the global direction there instead (the **Images** guideline for featured images, the **Copy** guideline for excerpts); Outstand AI defers to it and keeps the per-post override.
 
 ### Merge the default into a per-post prompt
 
-Add the `{DEFAULT_PROMPT}` token to a per-post prompt to keep the site-wide default from **Settings → Outstand AI** and add post-specific details to it. Outstand AI replaces the token with the default. Without the token, the per-post prompt replaces the default.
+Add the `{DEFAULT_PROMPT}` token to a per-post prompt to keep the site-wide default from **Settings → AI Prompts** and add post-specific details to it. Outstand AI replaces the token with the default. Without the token, the per-post prompt replaces the default.
 
 ```text
 {DEFAULT_PROMPT}

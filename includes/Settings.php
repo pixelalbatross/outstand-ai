@@ -71,7 +71,7 @@ class Settings extends BaseModule {
 
 		add_options_page(
 			__( 'Outstand AI', 'outstand-ai' ),
-			__( 'Outstand AI', 'outstand-ai' ),
+			__( 'AI Prompts', 'outstand-ai' ),
 			'manage_options',
 			self::PAGE_SLUG,
 			[ $this, 'render_settings_page' ]
